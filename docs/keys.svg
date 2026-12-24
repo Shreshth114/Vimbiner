@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 206" width="960" height="206" role="img" aria-labelledby="title description">
+  <title id="title">Vimbiner keyboard shortcuts</title>
+  <desc id="description">Hold Right Command and press H for left, J for down, K for up or L for right.</desc>
+  <defs>
+    <linearGradient id="board" x2="1" y2="1">
+      <stop stop-color="#23293b"/><stop offset="1" stop-color="#111622"/>
+    </linearGradient>
+    <linearGradient id="key" x2="0" y2="1">
+      <stop stop-color="#404a61"/><stop offset="1" stop-color="#2b3246"/>
+    </linearGradient>
+    <g id="cap">
+      <rect y="7" width="124" height="116" rx="18" fill="#080c17"/>
+      <rect width="124" height="116" rx="18" fill="url(#key)" stroke="#59647f" stroke-width="1.5"/>
+    </g>
+    <path id="arrow" d="M-15 0h30M4-11 15 0 4 11" fill="none" stroke="#79f0cc" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"/>
+  </defs>
+  <rect width="960" height="206" rx="24" fill="url(#board)"/>
+  <g font-family="-apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" text-anchor="middle" font-weight="600">
+    <g transform="translate(58 42)">
+      <rect y="7" width="214" height="116" rx="18" fill="#0b171d"/>
+      <rect width="214" height="116" rx="18" fill="#79f0cc" stroke="#aeffe4" stroke-width="1.5"/>
+      <path d="M97 35h20v20H97zm0 0v-7a7 7 0 1 0-7 7h7m20 0v-7a7 7 0 1 1 7 7h-7M97 55v7a7 7 0 1 1-7-7h7m20 0v7a7 7 0 1 0 7-7h-7" stroke="#162234" fill="none" stroke-width="4"/>
+      <text x="107" y="96" font-size="19" fill="#162234">Right Command</text>
+    </g>
+    <path d="M297 101h26m-13-13v26" stroke="#9da9bf" stroke-width="4" stroke-linecap="round"/>
+    <g font-size="37" fill="#fff">
+      <g transform="translate(348 42)"><use xlink:href="#cap"/><text x="62" y="52">H</text><use xlink:href="#arrow" transform="translate(62 85) rotate(180)"/></g>
+      <g transform="translate(491 42)"><use xlink:href="#cap"/><text x="62" y="52">J</text><use xlink:href="#arrow" transform="translate(62 85) rotate(90)"/></g>
+      <g transform="translate(634 42)"><use xlink:href="#cap"/><text x="62" y="52">K</text><use xlink:href="#arrow" transform="translate(62 85) rotate(-90)"/></g>
+      <g transform="translate(777 42)"><use xlink:href="#cap"/><text x="62" y="52">L</text><use xlink:href="#arrow" transform="translate(62 85)"/></g>
+    </g>
+  </g>
+</svg>
